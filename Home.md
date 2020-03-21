@@ -16,8 +16,22 @@ descr
 descr
 ### Statistiken
 descr
-### Sozialer Faktor
+
+### Soziales fördern
+#### Bereiche
+##### Soziales Comittment
 descr
+##### Sport
+##### Gesunde Ernährung
+##### Homeoffice
+Wie kann man das Homeoffice besser gestalten? Dies kann bereits daran liegen, dass Hardware fehlt oder relevante Kommunikationstools fehlen. 
+
+#### Austausch
+In jedem Bereich wird die Möglichkeit angeboten, sich über Lösungen auszutauschen. StayR bietet Threads an, die mit Themen versehen sind und unter welchen User mit Kommentaren agieren können. Dabei ist die Reichweite der User nicht beschränkt.
+
+#### Challenges
+Für die Bereiche Sport und Ernährung werden Challenges angeboten, an denen User in Gruppen teilnehmen können. Challenges laufen über einen bestimmten Zeitraum, in denen Videos oder Aufgaben gestellt werden. Bei erfolgreichem Bestehen werden dem User Punkte gutgeschrieben. 
+
 ### Ranking
 descr
 
