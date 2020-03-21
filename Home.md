@@ -22,6 +22,8 @@ descr
 ##### Soziales Comittment
 descr
 ##### Sport
+Dieser Bereich stellt Möglichkeiten für Sport @home dar. Ob Fitness, Zumba oder jeglicher anderer Sport kann mit Videos inspiriert werden. Die Sportbereiche können in Levels unterteilt werden.
+
 ##### Gesunde Ernährung
 ##### Homeoffice
 Wie kann man das Homeoffice besser gestalten? Dies kann bereits daran liegen, dass Hardware fehlt oder relevante Kommunikationstools fehlen. 
