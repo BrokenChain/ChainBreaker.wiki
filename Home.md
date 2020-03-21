@@ -1,7 +1,7 @@
 # Use Case
 ## Herausforderung
 ## Problemstellung
-# Zielgruppe
+## Zielgruppe
 
 # App
 ## Plattform
@@ -35,3 +35,5 @@ descr
 `cd backend`
 `python main.py`
 
+# Links
+[Projekt Status](https://devpost.com/software/break-the-chain)
