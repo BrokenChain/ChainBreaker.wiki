@@ -1,26 +1,33 @@
-Welcome to the ChainBreaker wiki!
+# Use Case
+## Herausforderung
+## Problemstellung
+# Zielgruppe
 
 # App
+## Plattform
+cross platform blabla
 
 ## Features
 ### HeatMap
 descr
 ### News Feed
 descr
-### Profile
+### Profil
 descr
-### Statistics
+### Statistiken
 descr
-### Social
+### Sozialer Faktor
 descr
 ### Ranking
 descr
 
-# Technical Implementation
-## Ionic
-## Server Side Implementation
+## Requirements?
 
-# Development Setup
+# Technischce Implementierung
+## Ionic
+## Server Implementierung
+
+# Entwicklungs-Setup
 `cd frontend`
 
 `ionic serve`
