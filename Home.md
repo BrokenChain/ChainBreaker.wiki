@@ -1,7 +1,18 @@
 # Use Case
-## Herausforderung
+
+Allgemein war es unser Ziel eine soziale Plattform zu erstellen, welche alle notwendigen Bereiche des Lebens abdeckt. Durch Gamification erhalten wir einen zusätzlichen Aspekt unsere User in sozialen Kontakt zu bringen und gleichzeitig etwas Gutes für die Gemeinschaft sowie für sich selbst zu tun.
+
 ## Problemstellung
+
+Der Coronavirus (CovID-19) verbreitet sich so unfassbar schnell und bereits in Bayern ist die Ausgangssperre ausgesprochen worden. Das war ein Resultat, da nicht alle Bürger mit der Bitte zu Hause zu bleiben kooperierten. Die Herausforderung ist ein System zu finden, welches den Menschen alternative Möglichkeiten zeigt und somit auch gleichzeitig den Bitten der Regierung nachkommt.
+
+## Herausforderung
+
+Ein Mensch hat so viele Aspekte, welche ihn beschreiben und beschäftigen. Zudem kommen noch die Individualität von Mensch zu Mensch. Die Herausforderung hier ist es die wichtigsten Komponenten herauszufinden um somit eine große Zielgruppe zu schaffen.
+
 ## Zielgruppe
+
+Zielgruppe sind alle Menschen, welche in sozialen Plattformen unterwegs sind und sein können. Die Ansteckung durch den Coronavirus betrifft genau diese, da man als nicht risikoreicher Mensch sich eher auf die Straße begibt. 
 
 # App
 ## Plattform
