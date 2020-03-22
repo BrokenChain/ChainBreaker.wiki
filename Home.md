@@ -31,7 +31,7 @@ Die HeatMap geht als Hauptfeature voran. Sie wird als Karte abgebildet, wo folge
 ### News Feed
 Der News Feed soll durch eine API oder durch die Admins gefüllt werden. Dadurch haben die User unserer Plattform einen live Update.
 
-![News Feed](https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/NewsFeed.png)
+<img src="https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/NewsFeed.png" width='230px' height='300px' />
 
 ### Profil
 Das Profil ist für jeden User abrufbar und zeigt unter anderem die Daten, sowie Achievments etc. an.
