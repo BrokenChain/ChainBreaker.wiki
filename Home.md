@@ -83,4 +83,5 @@ Das Ranking wurde bereits mehrfach erwähnt und ist mit eines der Hauptkomponent
 
 # Links
 [Devpost](https://devpost.com/software/break-the-chain)
-[Pitch auf Youtube]()
+
+[Pitch auf Youtube](https://youtu.be/FwCT3AFRhq0)
