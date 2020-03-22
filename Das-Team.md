@@ -1,14 +1,14 @@
-Founder & Develop
+## Founder & Develop
 Duc Mai
 
-Develop
+## Develop
 Thien Nguyen
 Mai Phuong Mai
 Kim Pham
 Andi NmGao
 Mario Turic
 
-Vertrieb & Marketing
+## Vertrieb & Marketing
 Minh Duc Nguyen
 Areum Han
 Suvaathie
