@@ -69,5 +69,7 @@ Für die Bereiche Sport und Ernährung werden Challenges angeboten, an denen Use
 ### Ranking
 Das Ranking wurde bereits mehrfach erwähnt und ist mit eines der Hauptkomponenten von StayR. Wir möchten dadurch ein kompetetives System zwischen Freunden erschaffen, welche sich gegenseitig motivieren, gemeinnützige oder auch gute Aktionen für sich selbst zu gestalten.
 
+<img src="https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/Ranking.png" width='230px' height='300px' />
+
 # Links
 [Projekt Status](https://devpost.com/software/break-the-chain)
