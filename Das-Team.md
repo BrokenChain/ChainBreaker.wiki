@@ -6,7 +6,7 @@
 - Thien Nguyen
 - Mai Phuong Mai
 - Kim Pham
-- Andi NmGao
+- Andrea Ngao
 - Mario Turic
 
 ## Vertrieb & Marketing
