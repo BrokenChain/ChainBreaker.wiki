@@ -56,9 +56,9 @@ Menschen im Alter über 70 oder mit Vorerkrankung betrifft es hier mit am stärk
 
 Weiterhin gilt die Gefährdung auch für Obdachlose, welche in der Krise nahezu hilflos sind. Auch hier möchten wir Abhilfe schaffen und wollen Partnerschaften mit aktiven Organisationen bilden, welche Hilfe über unsere Plattform nutzen können.
 
+Andere Rubriken im Sozialen Engagement zielen auf das Gesundheitssystem und die Gastronomen.
 Eine sehr hohe Belastung erfahren vor allem Krankenhäuser, bei denen die Kapazitäten knapp werden können. Damit diese unterstützt werden, wird die Möglichkeit angeboten, von zuhause aus zu helfen. Da die Menschen im Krankenhaus nicht aushelfen können, können die User über StayR spenden.
-
-Als letzten Bereich möchten wir die Gastronomie unterstützen. Vor allem Kleinrestaurants leiden in der Zeit sehr und bangen teilweise um Ihre Existenz. User können hier über Spenden oder Jobben Restaurants helfen.
+Zusätzlich möchte StayR die Gastronomie unterstützen. Vor allem Kleinrestaurants leiden in der Zeit sehr und bangen teilweise um Ihre Existenz. User können hier über Spenden oder Jobben Restaurants helfen.
 
 
 ##### Sport
