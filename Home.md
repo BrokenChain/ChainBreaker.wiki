@@ -21,7 +21,7 @@ Die Zielgruppe richtet sich an alle Menschen, welche in sozialen Plattformen unt
 Unsere Applikation ist eine Cross-Plattform Applikation, welche alle Geräte und Browser unterstützen soll. Die Applikation heißt StayR.
 
 ## Techstack
-StayR ist im Frontend mit dem Cross-Platform Framework Ionic aufgebaut. Die Dokumentation kann [hier](https://ionicframework.com/docs) nachgelesen werden. Die Applikation wurde in TypeScript und Angular geschrieben. Serverseitig wurde Python mit Flask verwendet.
+StayR ist im Frontend mit dem Cross-Platform Framework Ionic aufgebaut. Die Dokumentation kann [hier](https://ionicframework.com/docs) nachgelesen werden. Die Applikation wurde in TypeScript und Angular geschrieben. Wir verwendeten chart.js und amchart für die Statistiken und Grafiken. Der Server wurde mit Python und Flask aufgebaut.
 
 
 ## Features
