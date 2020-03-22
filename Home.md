@@ -16,17 +16,24 @@ Zielgruppe sind alle Menschen, welche in sozialen Plattformen unterwegs sind und
 
 # App
 ## Plattform
-cross platform blabla
+Unsere App ist eine Cross-Plattform, welche alle Geräten und Browser unterstützen sollen.
+
+# Techstack
+Frontend: Ionic (Angular), TypeScript
+Backend: Flask, Python
 
 ## Features
 ### HeatMap
-descr
+Die HeatMap geht als Hauptfeature voran. Sie wird als Karte abgebildet, wo folgende Informationen in Bundesländern zusammengefasst werden. User haben hierbei die Möglichkeit täglich zu entscheiden, ob sie heute zu Hause bleiben oder auch Homeoffice machen. Der Sinn dahinter ist es in einer HeatMap zu zeigen, wie viele Menschen wirklich daran teilnehmen um dadurch bei den Usern durchzudringen und Wellen zu schlagen.
+
 ### News Feed
-descr
+Der News Feed soll durch eine API oder durch die Admins gefüllt werden. Dadurch haben die User unserer Plattform einen live Update.
+
 ### Profil
-descr
+Das Profil ist für jeden User abrufbar und zeigt unter anderem die Daten, sowie Achievments etc. an.
+
 ### Statistiken
-descr
+Statistiken werden aktuell nur unter Freunden geteilt. Hierbei wird auch ein Ranking untereinander angezeigt, welches einen kompetetiven Modus erschafft.
 
 ### Soziales fördern
 #### Bereiche
