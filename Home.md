@@ -42,11 +42,15 @@ Im Laufe der Zeit können User eingeben, ob sie zuhause bleiben, Homeoffice betr
 ### Soziales Förderung
 Wir wollen Usern die Möglichkeit geben, sich sozial zu engagieren. Belohnt wird es unter anderem durch unser Gamification-System durch Punkten und Karma 😄 Überlegungen hier waren es Partnerschaften mit Organisationen zu bilden. Zudem sollte ein Austausch zwischen Usern ermöglicht werden, um sich gegenseitig zu unterstützen und zu motivieren.
 
-<img src="https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/SocialCommittment.png" width='230px' height='350px' />
-
 #### Bereiche
 
 <img src="https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/Rubriken.png" width='230px' height='350px' />
+
+
+##### Soziales Engagement
+User können sich bewerben, wodurch dann Aufträge erstellt werden und Ihnen detailliert zugesendet werden. Bestenfalls sind diese Aufträge sehr beliebt und selten. Abgerechnet wird abhängig durch die Organisation durch Bezahlung oder lediglich durch Punkte im System, die es sowieso geben wird.
+
+<img src="https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/SocialCommittment.png" width='230px' height='350px' />
 
 Menschen im Alter über 70 oder mit Vorerkrankung betrifft es hier mit am stärksten. Durch die hohe Bedrohung und der niedrigen Überlebenschance möchten wir ein Zeichen setzen und Ihnen Hilfe bieten. Durch Aktivitäten wie Einkaufen zwingen wir gefährdete Menschen nicht mehr aus dem Haus und schützen somit auch ihr Leben.
 
@@ -56,8 +60,6 @@ Eine sehr hohe Belastung erfahren vor allem Krankenhäuser, bei denen die Kapazi
 
 Als letzten Bereich möchten wir die Gastronomie unterstützen. Vor allem Kleinrestaurants leiden in der Zeit sehr und bangen teilweise um Ihre Existenz. User können hier über Spenden oder Jobben Restaurants helfen.
 
-##### Soziales Committment
-User können sich bewerben, wodurch dann Aufträge erstellt werden und Ihnen detailliert zugesendet werden. Bestenfalls sind diese Aufträge sehr beliebt und selten. Abgerechnet wird abhängig durch die Organisation durch Bezahlung oder lediglich durch Punkte im System, die es sowieso geben wird.
 
 ##### Sport
 Dieser Bereich stellt Möglichkeiten für Sport @home dar. Ob Fitness, Zumba oder jeglicher anderer Sport kann mit Videos inspiriert werden. Die Sportbereiche können in Levels unterteilt werden. Außerdem kann man eigene Pläne hochstellen und aktiv melden, wodurch andere User dann Zugriff darauf haben. Am Tag kann man bis zu zwei mal Sport betreiben, wodurch Sport zu Hause oder alleine joggen mehr Punkte gibt als ins Fitnessstudio zu gehen. Dieser Bereich zählt als einer der wichtigsten Aspekte eines Menschen und gibt daher vergleichsweise mehr Punkte als gemeinsames Spielen am Computer.
