@@ -15,5 +15,3 @@ Welcome to the ChainBreaker wiki!
 `cd backend`
 `python main.py`
 
-## Rest APIs
-
