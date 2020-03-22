@@ -1,12 +1,12 @@
 # Use Case
 
-Allgemein war es unser Ziel eine soziale Plattform zu erstellen, welche alle notwendigen Bereiche des Lebens abdeckt. Durch Gamification erhalten wir einen zusätzlichen Aspekt unsere User in sozialen Kontakt zu bringen und gleichzeitig etwas Gutes für die Gemeinschaft sowie für sich selbst zu tun.
+Unsere Vision ist es eine soziale Plattform zu erstellen, welche alle notwendigen Bereiche des Lebens abdeckt. Im Vordergrund stehen der soziale Aspekt, Entertainment in den vier Wänden und das Engagement der Bürger. Durch Gamification erhalten wir einen zusätzlichen Aspekt, unsere User zu motivieren und gleichzeitig etwas Gutes für die Gemeinschaft sowie für sich selbst zu tun.
 
 ![Startseite](https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/startpage.png)
 
 ## Problemstellung
 
-Der Coronavirus (CovID-19) verbreitet sich so unfassbar schnell und bereits in Bayern ist die Ausgangssperre ausgesprochen worden. Das war ein Resultat, da nicht alle Bürger mit der Bitte zu Hause zu bleiben kooperierten. Die Herausforderung ist ein System zu finden, welches den Menschen alternative Möglichkeiten zeigt und somit auch gleichzeitig den Bitten der Regierung nachkommt.
+Der Coronavirus (CovID-19) verbreitet sich unfassbar schnell, sodass in Bayern bereits die Ausgangssperre ausgesprochen wurde. Dies resultierte, da nicht alle Bürger mit der Bitte zu Hause zu bleiben kooperierten. Die Herausforderung des Projektes ist es ein System zu entwickeln, welches den Menschen alternative Möglichkeiten zuhause zeigt und somit auch gleichzeitig den Bitten der Regierung nachkommt.
 
 ## Herausforderung
 
@@ -14,11 +14,12 @@ Ein Mensch hat so viele Aspekte, welche ihn beschreiben und beschäftigen. Zudem
 
 ## Zielgruppe
 
-Zielgruppe sind alle Menschen, welche in sozialen Plattformen unterwegs sind und sein können. Die Ansteckung durch den Coronavirus betrifft genau diese, da man als nicht risikoreicher Mensch sich eher auf die Straße begibt. 
+Die Zielgruppe richtet sich an alle Menschen, welche in sozialen Plattformen unterwegs sind und sein können. Die Ansteckung durch den Coronavirus betrifft genau diese, da man als nicht risikoreicher Mensch sich eher auf die Straße begibt. Die Zielgruppe umfasst auch die Menschen, die Inspiration für das Entertainment zuhause suchen. 
 
 # App
 ## Plattform
-Unsere App ist eine Cross-Plattform, welche alle Geräten und Browser unterstützen sollen.
+Unsere Applikation ist eine Cross-Plattform Applikation, welche alle Geräte und Browser unterstützen soll. Die Applikation heißt StayR.
+StayR setzt sich als Ziel, sowohl mobil als auch im Web ansprechbar zu sein. 
 
 ## Techstack
 Frontend: Ionic (Angular), TypeScript
