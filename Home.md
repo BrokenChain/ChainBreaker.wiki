@@ -42,6 +42,8 @@ Statistiken werden aktuell nur unter Freunden geteilt. Hierbei wird auch ein Ran
 ### Soziales Förderung
 Wir wollen Usern die Möglichkeit geben, sich sozial zu engagieren. Belohnt wird es unter anderem durch unser Gamification-System durch Punkten und Karma 😄 Überlegungen hier waren es Partnerschaften mit Organisationen zu bilden.
 
+<img src="https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/SocialCommittment.png" width='230px' height='350px' />
+
 #### Bereiche
 Menschen im Alter über 70 oder mit Vorerkrankung betrifft es hier mit am stärksten. Durch die hohe Bedrohung und der niedrigen Überlebenschance möchten wir ein Zeichen setzen und Ihnen Hilfe bieten. Durch Aktivitäten wie Einkaufen zwingen wir gefährdete Menschen nicht mehr aus dem Haus und schützen somit auch ihr Leben.
 
