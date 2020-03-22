@@ -2,6 +2,8 @@
 
 Allgemein war es unser Ziel eine soziale Plattform zu erstellen, welche alle notwendigen Bereiche des Lebens abdeckt. Durch Gamification erhalten wir einen zusätzlichen Aspekt unsere User in sozialen Kontakt zu bringen und gleichzeitig etwas Gutes für die Gemeinschaft sowie für sich selbst zu tun.
 
+![Startseite](https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/startpage.png)
+
 ## Problemstellung
 
 Der Coronavirus (CovID-19) verbreitet sich so unfassbar schnell und bereits in Bayern ist die Ausgangssperre ausgesprochen worden. Das war ein Resultat, da nicht alle Bürger mit der Bitte zu Hause zu bleiben kooperierten. Die Herausforderung ist ein System zu finden, welches den Menschen alternative Möglichkeiten zeigt und somit auch gleichzeitig den Bitten der Regierung nachkommt.
