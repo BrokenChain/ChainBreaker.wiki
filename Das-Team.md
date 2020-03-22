@@ -1,8 +1,8 @@
-## Founder & Develop
+## Founder & Developer
 - Duc Mai
 <img src="https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/Copied_Duc.png" width='320px' height='350px' />
 
-## Develop
+## Developer
 - Thien Nguyen
 - Mai Phuong Mai
 - Kim Pham
