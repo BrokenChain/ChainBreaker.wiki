@@ -46,6 +46,12 @@ Wir wollen Usern die Möglichkeit geben, sich sozial zu engagieren. Belohnt wird
 
 <img src="https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/Rubriken.png" width='230px' height='350px' />
 
+##### Kochen
+
+In diesem Bereich möchten wir die Ernährung fördern, welche gleichzeitig auch gesund sein soll. Hierzu wollen wir eine Menge an Rezepten als auch einen Feed zur Verfügung stellen. Der Feed soll Abhilfe zum möglichen Mangel an gesundem Essen darstellen, falls durch Hamsterkäufe viele Lebensmittel nur noch gering verfügbar sind. Dadurch kann man Rezepte anderer User anfragen und sich Tipps & Tricks einholen.
+
+##### Sport
+In dieser Rubrik werden Möglichkeiten für den Sport @home dargestellt. Ob Fitness, Zumba oder jeglicher anderer Sport kann mit Videos inspiriert werden. Die Sportbereiche können in Levels unterteilt werden. Außerdem kann man eigene Pläne hochstellen und aktiv melden, wodurch andere User dann Zugriff darauf haben. Am Tag kann man bis zu zwei mal Sport betreiben, wodurch Sport zu Hause oder alleine joggen mehr Punkte gibt als ins Fitnessstudio zu gehen. Dieser Bereich zählt als einer der wichtigsten Aspekte eines Menschen und gibt daher vergleichsweise mehr Punkte als gemeinsames Spielen am Computer.
 
 ##### Soziales Engagement
 User können sich bewerben, wodurch dann Aufträge erstellt werden und Ihnen detailliert zugesendet werden. Bestenfalls sind diese Aufträge sehr beliebt und selten. Abgerechnet wird abhängig durch die Organisation durch Bezahlung oder lediglich durch Punkte im System, die es sowieso geben wird.
@@ -60,13 +66,6 @@ Andere Rubriken im Sozialen Engagement zielen auf das Gesundheitssystem und die 
 Eine sehr hohe Belastung erfahren vor allem Krankenhäuser, bei denen die Kapazitäten knapp werden können. Damit diese unterstützt werden, wird die Möglichkeit angeboten, von zuhause aus zu helfen. Da die Menschen im Krankenhaus nicht aushelfen können, können die User über StayR spenden.
 Zusätzlich möchte StayR die Gastronomie unterstützen. Vor allem Kleinrestaurants leiden in der Zeit sehr und bangen teilweise um Ihre Existenz. User können hier über Spenden oder Jobben Restaurants helfen.
 
-
-##### Sport
-Dieser Bereich stellt Möglichkeiten für Sport @home dar. Ob Fitness, Zumba oder jeglicher anderer Sport kann mit Videos inspiriert werden. Die Sportbereiche können in Levels unterteilt werden. Außerdem kann man eigene Pläne hochstellen und aktiv melden, wodurch andere User dann Zugriff darauf haben. Am Tag kann man bis zu zwei mal Sport betreiben, wodurch Sport zu Hause oder alleine joggen mehr Punkte gibt als ins Fitnessstudio zu gehen. Dieser Bereich zählt als einer der wichtigsten Aspekte eines Menschen und gibt daher vergleichsweise mehr Punkte als gemeinsames Spielen am Computer.
-
-##### Gesunde Ernährung
-
-Auch die Ernährung wollen wir fördern, welche gleichzeitig auch gesund sein soll. Hierzu wollen wir eine Menge an Rezepten als auch einen Feed zur Verfügung stellen. Der Feed soll Abhilfe zum möglichen Mangel an gesundem Essen darstellen, falls durch Hamsterkäufe viele Lebensmittel nur noch gering verfügbar sind. Dadurch kann man Rezepte anderer User anfragen und sich Tipps & Tricks einholen.
 
 ##### Homeoffice
 Wie kann man das Homeoffice besser gestalten? Dies kann bereits daran liegen, dass Hardware fehlt oder relevante Kommunikationstools fehlen. Durch den Austausch in einem Forum möchten wir den Usern die Möglichkeit bieten, sich Tipp & Tricks von anderen Usern abzuschauen. Ein großes Thema ist unter anderem die Kinderbetreeung im Homeoffice.
