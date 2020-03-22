@@ -18,7 +18,7 @@ Zielgruppe sind alle Menschen, welche in sozialen Plattformen unterwegs sind und
 ## Plattform
 Unsere App ist eine Cross-Plattform, welche alle Geräten und Browser unterstützen sollen.
 
-# Techstack
+## Techstack
 Frontend: Ionic (Angular), TypeScript
 Backend: Flask, Python
 
@@ -35,16 +35,24 @@ Das Profil ist für jeden User abrufbar und zeigt unter anderem die Daten, sowie
 ### Statistiken
 Statistiken werden aktuell nur unter Freunden geteilt. Hierbei wird auch ein Ranking untereinander angezeigt, welches einen kompetetiven Modus erschafft.
 
-### Soziales fördern
+### Soziales Förderung
+Wir wollen Usern die Möglichkeit geben, sich sozial zu engagieren. Belohnt wird es unter anderem durch unser Gamification-System durch Punkten und Karma 😄 Überlegungen hier waren es Partnerschaften mit Organisationen zu bilden.
+
 #### Bereiche
-##### Soziales Comittment
-descr
+Menschen im Alter über 70 oder mit Vorerkrankung betrifft es hier mit am stärksten. Durch die hohe Bedrohung und der niedrigen Überlebenschance möchten wir ein Zeichen setzen und Ihnen Hilfe bieten. Durch Aktivitäten wie Einkaufen zwingen wir gefährdete Menschen nicht mehr aus dem Haus und schützen somit auch ihr Leben.
+
+Weiterhin gilt die Gefährdung auch für Obdachlose, welche in der Krise nahezu hilflos sind. Auch hier möchten wir Abhilfe schaffen und wollen Partnerschaften mit aktiven Organisationen bilden, welche Hilfe über unsere Plattform nutzen können.
+##### Soziales Committment
+User können sich bewerben, wodurch dann Aufträge erstellt werden und Ihnen detailliert zugesendet werden. Bestenfalls sind diese Aufträge sehr beliebt und selten. Abgerechnet wird abhängig durch die Organisation durch Bezahlung oder lediglich durch Punkte im System, die es sowieso geben wird.
 ##### Sport
-Dieser Bereich stellt Möglichkeiten für Sport @home dar. Ob Fitness, Zumba oder jeglicher anderer Sport kann mit Videos inspiriert werden. Die Sportbereiche können in Levels unterteilt werden.
+Dieser Bereich stellt Möglichkeiten für Sport @home dar. Ob Fitness, Zumba oder jeglicher anderer Sport kann mit Videos inspiriert werden. Die Sportbereiche können in Levels unterteilt werden. Auch kann man eigene Pläne hochstellen und aktiv melden, wodurch andere User dann Zugriff darauf haben. Am Tag kann man bis zu zwei mal Sport betreiben, wodurch Sport zu Hause oder alleine joggen mehr Punkte gibt als ins Fitnessstudio zu gehen. Dieser Bereich zählt als einer der Wichtigsten Aspekte eines Menschen und gibt daher vergleichsweise mehr Punkte als gemeinsames Spielen am Computer.
 
 ##### Gesunde Ernährung
+
+Auch die Ernährung wollen wir fördern, welche gleichzeitig auch gesund sein soll. Hierzu wollen wir eine Menge an Rezepten als auch einen Feed zur Verfügung stellen. Der Feed soll Abhilfe zum möglichen Mangel an gesundem Essen darstellen, falls durch Hamsterkäufe viele Lebensmittel nur noch gering verfügbar sind. Dadurch kann man Rezepte anderer User Anfragen und sich Tipps & Tricks einholen.
+
 ##### Homeoffice
-Wie kann man das Homeoffice besser gestalten? Dies kann bereits daran liegen, dass Hardware fehlt oder relevante Kommunikationstools fehlen. 
+Wie kann man das Homeoffice besser gestalten? Dies kann bereits daran liegen, dass Hardware fehlt oder relevante Kommunikationstools fehlen. Durch den Austausch in einem Forum möchten wir den Usern die Möglichkeit bieten, sich Tipp & Tricks von anderen Usern abzuschauen. Ein großes Thema ist unter anderem die Kinderbetreeung im Homeoffice.
 
 #### Austausch
 In jedem Bereich wird die Möglichkeit angeboten, sich über Lösungen auszutauschen. StayR bietet Threads an, die mit Themen versehen sind und unter welchen User mit Kommentaren agieren können. Dabei ist die Reichweite der User nicht beschränkt.
@@ -53,21 +61,7 @@ In jedem Bereich wird die Möglichkeit angeboten, sich über Lösungen auszutaus
 Für die Bereiche Sport und Ernährung werden Challenges angeboten, an denen User in Gruppen teilnehmen können. Challenges laufen über einen bestimmten Zeitraum, in denen Videos oder Aufgaben gestellt werden. Bei erfolgreichem Bestehen werden dem User Punkte gutgeschrieben. 
 
 ### Ranking
-descr
-
-## Requirements?
-
-# Technischce Implementierung
-## Ionic
-## Server Implementierung
-
-# Entwicklungs-Setup
-`cd frontend`
-
-`ionic serve`
-
-`cd backend`
-`python main.py`
+Das Ranking wurde bereits mehrfach erwähnt und ist mit eines der Hauptkomponenten von StayR. Wir möchten dadurch ein kompetetives System zwischen Freunden erschaffen, welche sich gegenseitig motivieren, gemeinnützige oder auch gute Aktionen für sich selbst zu gestalten.
 
 # Links
 [Projekt Status](https://devpost.com/software/break-the-chain)
