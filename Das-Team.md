@@ -11,4 +11,4 @@
 ## Vertrieb & Marketing
 - Minh Duc Nguyen
 - Areum Han
-- Suvaathie Jothinathan
+- Suvaathie Natascha Jothinathan
