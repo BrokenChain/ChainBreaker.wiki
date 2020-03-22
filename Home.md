@@ -45,6 +45,7 @@ Wir wollen Usern die Möglichkeit geben, sich sozial zu engagieren. Belohnt wird
 <img src="https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/SocialCommittment.png" width='230px' height='350px' />
 
 #### Bereiche
+<img src="https://github.com/BrokenChain/ChainBreaker/blob/master/frontend/src/assets/wiki_imgages/Rubriken.png" width='230px' height='300px' />
 Menschen im Alter über 70 oder mit Vorerkrankung betrifft es hier mit am stärksten. Durch die hohe Bedrohung und der niedrigen Überlebenschance möchten wir ein Zeichen setzen und Ihnen Hilfe bieten. Durch Aktivitäten wie Einkaufen zwingen wir gefährdete Menschen nicht mehr aus dem Haus und schützen somit auch ihr Leben.
 
 Weiterhin gilt die Gefährdung auch für Obdachlose, welche in der Krise nahezu hilflos sind. Auch hier möchten wir Abhilfe schaffen und wollen Partnerschaften mit aktiven Organisationen bilden, welche Hilfe über unsere Plattform nutzen können.
